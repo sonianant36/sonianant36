@@ -74,7 +74,7 @@ I'm actively seeking **Full-Time Data Analyst, Business Analyst, BI Analyst, or 
 
 Particularly drawn to teams where analytics directly informs strategic decisions rather than serves as backwards-looking reporting.
 
-📧 **anant.soni369@gmail.com**
+📧 **sonianant936@gmail.com**
 🔗 **[LinkedIn](https://www.linkedin.com/in/anant-soni)**
 📍 **Boston, MA** · Open to relocation
 
